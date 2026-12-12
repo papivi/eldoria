@@ -128,19 +128,13 @@ footer{text-align:center;padding:40px 20px;border-top:1px solid var(--line);colo
 .texto ul,.texto ol{margin:10px 0 10px 24px}
 .texto li{margin:6px 0}
 .texto b{color:var(--cream)}
-.foto{margin:24px auto;max-width:720px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel)}
-.foto img{display:block;width:100%;height:auto}
-.foto figcaption{padding:10px 14px;font-size:14px;color:var(--sky)}
-.foto.falta{border-style:dashed;padding:34px 20px;text-align:center;color:var(--slate);font-size:14px}
-.foto.falta img,.foto.falta figcaption{display:none}
-.foto.falta::before{content:attr(data-falta)}
 .flujo{display:block;width:100%;max-width:760px;margin:28px auto 6px}
 </style>
 </head>
 <body>
 <canvas id="cielo"></canvas>
 <nav>
-  <a href="#inicio">Inicio</a><a href="#sendas">Tu camino</a><a href="#economia">Economía</a><a href="#naciones">Naciones</a><a href="#guerra">Guerra</a><a href="#mods">Mods</a><a href="#entrar">Cómo entrar</a><a href="#dudas">Dudas</a>
+  <a href="#inicio">Inicio</a><a href="#sendas">Tu camino</a><a href="#economia">Economía</a><a href="#naciones">Naciones</a><a href="#guerra">Guerra</a><a href="#normas">Normas</a><a href="#controles">Controles</a><a href="#reglas">Vida en el servidor</a><a href="#mods">Mods</a><a href="#entrar">Cómo entrar</a><a href="#dudas">Dudas</a>
 </nav>
 <main>
 <section class="hero" id="inicio">
@@ -165,52 +159,50 @@ footer{text-align:center;padding:40px 20px;border-top:1px solid var(--line);colo
 <section id="economia" class="revela">
   <div class="titulo"><h2>La economía</h2><p>Una sola moneda para todo. Así se gana y así se gasta.</p><div class="adorno">✦</div></div>
   <div class="texto">
-    <figure class="foto" data-falta="Dibujo pendiente: ilustración de la economía de Eldoria (mira IMAGENES-PENDIENTES.txt)"><img src="eldoria-img/dibujo-economia.png" alt="Ilustración: un mercado medieval con monedas y cofres" loading="lazy" onerror="this.parentNode.classList.add('falta')"></figure>
 
     <h3>Tu dinero</h3>
     <p>En Eldoria hay <b>una sola moneda</b>. Tu dinero es un <b>saldo</b> que va contigo: empiezas con <b>50 monedas</b> y <b>no se pierde si mueres</b>.</p>
     <ul>
       <li><code>/saldo</code> te dice cuánto tienes.</li>
       <li><code>/pagar Nombre 50</code> paga 50 monedas a un amigo.</li>
-      <li>Si encuentras monedas de verdad (las del mod Lightman's Currency), <b>se convierten solas en saldo</b> al cogerlas.</li>
+      <li>Las <b>monedas de Eldoria</b> que sueltan monstruos y cofres <b>se convierten solas en saldo</b> al cogerlas.</li>
     </ul>
-    <div class="tabla"><table>
-      <tr><th>Moneda</th><th>Vale</th></tr>
-      <tr><td>Cobre</td><td>1</td></tr><tr><td>Hierro</td><td>2</td></tr><tr><td>Oro</td><td>5</td></tr>
-      <tr><td>Esmeralda</td><td>10</td></tr><tr><td>Diamante</td><td>25</td></tr><tr><td>Netherita</td><td>100</td></tr>
-    </table></div>
 
     <h3>Cómo ganar dinero</h3>
     <ul>
       <li><b>Jugar:</b> +10 monedas cada día de Minecraft (20 minutos) que estés conectado.</li>
-      <li><b>Vender en el mercado:</b> escribe <code>/mercado</code> o pulsa <b>H</b> y entra en Mercado.</li>
+      <li><b>Vender en el mercado:</b> escribe <code>/mercado</code> o pulsa <b>H</b> y entra en Mercado. Haz clic en lo que quieras vender y te pagan al momento.</li>
       <li><b>Misiones de la nación:</b> cinco misiones que cambian cada 8 horas. Todos los miembros suman, y el premio va a la tesorería.</li>
       <li><b>Dungeons:</b> los cofres de las estructuras traen un objeto extra y, a veces, monedas.</li>
       <li><b>Monstruos y cofres</b> sueltan monedas a veces.</li>
     </ul>
-    <figure class="foto" data-falta="Captura pendiente: el mercado (pulsa H y abre Mercado)"><img src="eldoria-img/captura-mercado.png" alt="Captura del mercado" loading="lazy" onerror="this.parentNode.classList.add('falta')"><figcaption>El mercado: eliges qué vender y cobras al momento.</figcaption></figure>
 
     <div class="tabla"><table>
       <tr><th>En el mercado vendes</th><th>Te pagan</th></tr>
       <tr><td>32 de trigo, zanahoria, patata, troncos de roble o carne podrida</td><td>4 monedas</td></tr>
-      <tr><td>32 de carbón</td><td>6 monedas</td></tr>
+      <tr><td>32 de hueso o de hilo</td><td>5 monedas</td></tr>
+      <tr><td>16 de cuero o de lingote de cobre</td><td>5 monedas</td></tr>
+      <tr><td>32 de carbón, redstone o lapislázuli</td><td>6 monedas</td></tr>
+      <tr><td>16 de pólvora</td><td>6 monedas</td></tr>
+      <tr><td>16 de cuarzo</td><td>7 monedas</td></tr>
       <tr><td>8 lingotes de hierro</td><td>8 monedas</td></tr>
-      <tr><td>8 lingotes de oro</td><td>12 monedas</td></tr>
       <tr><td>4 esmeraldas</td><td>8 monedas</td></tr>
       <tr><td>1 diamante</td><td>10 monedas</td></tr>
+      <tr><td>8 lingotes de oro</td><td>12 monedas</td></tr>
     </table></div>
+
+    <p><b>Tope diario:</b> con el mercado puedes ganar como máximo <b>250 monedas al día</b>. Así nadie se hace rico solo vendiendo.</p>
 
     <h3>En qué se gasta</h3>
     <ul>
       <li><b>Fundar una nación:</b> 100 monedas.</li>
       <li><b>Pagar a tus soldados:</b> 2 monedas por soldado cada día de Minecraft.</li>
-      <li><b>Terrenos:</b> los 4 primeros son gratis y el resto cuesta 1 moneda al día cada uno.</li>
+      <li><b>Terrenos:</b> los 4 primeros son gratis y el resto cuesta 1 moneda al día cada uno. Si no se paga durante 48 horas, se pierde el terreno.</li>
       <li><b>Chunks extra:</b> desde 20 monedas, y cada uno cuesta 5 más que el anterior.</li>
     </ul>
 
     <h3>La tesorería de la nación</h3>
-    <p>Cada nación tiene un <b>fondo común</b>. De ahí se pagan solos los sueldos de los soldados y el alquiler de los terrenos. Cualquier miembro puede ingresar dinero desde el menú (<b>H → Nación</b>) o con <code>/tesoreria ingresar 50</code>. Solo el líder y los oficiales pueden sacar.</p>
-    <figure class="foto" data-falta="Captura pendiente: menú H, pestaña Nación"><img src="eldoria-img/captura-menu-nacion.png" alt="Captura del menú de la nación" loading="lazy" onerror="this.parentNode.classList.add('falta')"><figcaption>El menú de la tecla H: tesorería, terrenos y compra de chunks.</figcaption></figure>
+    <p>Cada nación tiene un <b>fondo común</b>. De ahí se pagan solos los sueldos de los soldados y el alquiler de los terrenos. Cualquier miembro puede ingresar dinero desde el menú (<b>H → Nación</b>) o con <code>/tesoreria ingresar 50</code>.</p>
 
     <svg class="flujo" viewBox="0 0 760 250" role="img" aria-label="Esquema: el dinero entra por jugar, vender y misiones, pasa por tu saldo y la tesorería, y sale en sueldos, terrenos y chunks">
       <defs><marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e9b660"/></marker></defs>
@@ -236,77 +228,232 @@ footer{text-align:center;padding:40px 20px;border-top:1px solid var(--line);colo
 </section>
 
 <section id="naciones" class="revela">
-  <div class="titulo"><h2>Naciones y terrenos</h2><p>Funda tu nación, reclama tu tierra y rodéate de soldados.</p><div class="adorno">✦</div></div>
+  <div class="titulo"><h2>Naciones y terrenos</h2><p>Funda tu nación, organiza a tu gente, reclama tu tierra y rodéate de soldados.</p><div class="adorno">✦</div></div>
   <div class="texto">
-    <figure class="foto" data-falta="Dibujo pendiente: ilustración de una nación (mira IMAGENES-PENDIENTES.txt)"><img src="eldoria-img/dibujo-naciones.png" alt="Ilustración: un castillo con su bandera y su territorio" loading="lazy" onerror="this.parentNode.classList.add('falta')"></figure>
 
-    <h3>Fundar una nación</h3>
+    <p>Una <b>nación</b> es tu alianza: comparte terreno, dinero, soldados, mercado y guerras. Sin nación puedes jugar y ganar monedas, pero solo reclamar 1 chunk (un cuadrado de 16×16 bloques).</p>
+
+    <h3>Empezar en 5 pasos</h3>
     <ol>
-      <li>Ten al menos <b>100 monedas</b> en tu saldo.</li>
-      <li>Escribe <code>/nation create NombreDeTuNación</code>.</li>
-      <li>La nación se crea al momento, no hace falta que nadie la apruebe.</li>
-      <li>Invita a tus amigos con <code>/nation invite Nombre</code>.</li>
+      <li><b>Junta 100 monedas.</b> Empiezas con 50; el resto lo ganas jugando y vendiendo.</li>
+      <li><b>Funda la nación:</b> <code>/nation create NombreDeTuNación</code>. Se crea al momento, nadie tiene que aprobarla.</li>
+      <li><b>Invita a tus amigos:</b> <code>/nation invite Nombre</code>.</li>
+      <li><b>Reclama tu base:</b> pulsa <b>K</b> y marca los cuadrados.</li>
+      <li><b>Llena la tesorería:</b> <code>/tesoreria ingresar 50</code>. De ahí salen sueldos, alquileres y apuestas de guerra.</li>
     </ol>
-    <p>El <b>líder</b> manda en la nación y puede <b>ascender a oficiales</b> a quien quiera (<code>/nation promote Nombre</code>). Un <b>oficial</b> queda un escalón por debajo del líder y puede invitar y expulsar, reclamar terreno, ascender a otros miembros, declarar guerras, gestionar alianzas y paces y cambiar la reputación.</p>
+
+    <h3>Quién puede hacer qué</h3>
+    <div class="tabla"><table>
+      <tr><th>Acción</th><th>Líder</th><th>Oficial</th><th>Miembro</th></tr>
+      <tr><td>Invitar y expulsar</td><td>✅</td><td>✅</td><td>—</td></tr>
+      <tr><td>Reclamar terreno y comprar chunks</td><td>✅</td><td>✅</td><td>—</td></tr>
+      <tr><td>Ascender a otros (<code>/nation promote Nombre</code>)</td><td>✅</td><td>✅</td><td>—</td></tr>
+      <tr><td>Declarar guerra, alianzas y paces</td><td>✅</td><td>✅</td><td>—</td></tr>
+      <tr><td>Cambiar la reputación de un forastero</td><td>✅</td><td>✅</td><td>—</td></tr>
+      <tr><td>Poner precios en el puesto</td><td>✅</td><td>✅</td><td>—</td></tr>
+      <tr><td>Sacar dinero de la tesorería (<b>H → Nación → Sacar 100</b>)</td><td>✅</td><td>✅</td><td>—</td></tr>
+      <tr><td>Meter dinero en la tesorería</td><td>✅</td><td>✅</td><td>✅</td></tr>
+      <tr><td>Dar órdenes a los soldados</td><td>✅</td><td>✅</td><td>✅</td></tr>
+      <tr><td>Llenar el depósito del puesto</td><td>✅</td><td>✅</td><td>✅</td></tr>
+      <tr><td>Hacer misiones</td><td>✅</td><td>✅</td><td>✅</td></tr>
+    </table></div>
 
     <h3>Reclamar terreno</h3>
-    <p>Pulsa <b>K</b> para abrir el <b>mapa de terrenos</b>. Haz clic en los cuadrados que quieras reclamar (arrastra para marcar varios) y clic derecho para quitarlos. También puedes usar <code>/claim</code> en el chunk donde estás.</p>
-    <figure class="foto" data-falta="Captura pendiente: el mapa de terrenos (tecla K) con algún terreno reclamado"><img src="eldoria-img/captura-mapa-terrenos.png" alt="Captura del mapa de terrenos" loading="lazy" onerror="this.parentNode.classList.add('falta')"><figcaption>El mapa de terrenos (tecla K). Tu nación se ve con su color.</figcaption></figure>
+    <p>Pulsa <b>K</b> para abrir el <b>mapa de terrenos</b>. Haz clic en los cuadrados que quieras (arrastra para marcar varios) y clic derecho para soltarlos. También puedes usar <code>/claim</code> en el chunk donde estás.</p>
     <ul>
-      <li>Un terreno reclamado queda <b>protegido</b>: solo los de tu nación (y los amigos) pueden tocarlo.</li>
-      <li>Cada nación puede reclamar unos <b>8 chunks por miembro</b>, y el límite sube con el nivel de la nación hasta 64. Sin nación solo puedes reclamar 1.</li>
-      <li><b>Comprar más:</b> en <b>H → Nación</b> pulsa «Comprar chunk». Cuesta 20 monedas y cada uno cuesta 5 más que el anterior. El tope son 100 chunks. Compran el líder y los oficiales, y se paga de la tesorería.</li>
-      <li><b>Alquiler:</b> los 4 primeros terrenos son gratis. Del resto se cobra 1 moneda al día cada uno, de la tesorería. Si no hay dinero, el menú te avisa de cuáles están sin pagar.</li>
+      <li>Un terreno reclamado queda <b>protegido</b>: solo tu nación (y los amigos) pueden tocarlo.</li>
+      <li>Unos <b>8 chunks por miembro</b> de partida; el límite sube con el nivel de la nación hasta 64.</li>
+      <li><b>Comprar más:</b> <b>H → Nación → Comprar chunk</b>. El primero cuesta 20 monedas y cada uno 5 más que el anterior, hasta 100 por miembro. Se paga de la tesorería.</li>
+      <li><b>Alquiler:</b> los 4 primeros son gratis; los demás, 1 moneda por día de Minecraft cada uno. Sin dinero la tesorería queda en negativo, y un terreno con <b>más de 48 horas sin pagar se pierde</b>.</li>
     </ul>
 
+    <h3>La tesorería</h3>
+    <p>Es el fondo común. Ingresa desde <b>H → Nación</b> o con <code>/tesoreria ingresar 50</code>. Solo el líder y los oficiales pueden sacar. Las <b>misiones de nación</b> (<code>/misiones</code>) también la llenan: hay 5 a la vez, cambian cada 8 horas y todos los miembros suman al mismo progreso.</p>
+
     <h3>Soldados</h3>
-    <p>Con los reclutas puedes contratar soldados que defienden tu nación. Necesitan <b>sueldo</b>: 2 monedas cada uno por día de Minecraft, que salen de la tesorería. En <b>H → Soldados</b> puedes pagar por adelantado 1, 4 u 8 días.</p>
-    <figure class="foto" data-falta="Captura pendiente: menú H, pestaña Soldados"><img src="eldoria-img/captura-menu-soldados.png" alt="Captura del menú de soldados" loading="lazy" onerror="this.parentNode.classList.add('falta')"></figure>
+    <p>Los reclutas defienden tu nación y pelean en tus guerras. <b>Cualquier miembro puede darles órdenes</b>, aunque los haya contratado otro: pulsa <code>R</code> mirando al soldado, o elige varios con <code>U</code>.</p>
+    <ul>
+      <li><b>Sueldo:</b> 2 monedas por soldado y día de Minecraft, de la tesorería. En <b>H → Soldados</b> puedes adelantar 1, 4 u 8 días.</li>
+      <li>⚠️ Con <b>24 horas sin cobrar</b> se ponen en huelga y <b>pueden atacaros</b>.</li>
+      <li>⚠️ Con <b>48 horas sin cobrar</b> <b>se marchan</b> y los pierdes.</li>
+    </ul>
+
+    <h3>Fuego amigo</h3>
+    <p>Dentro de una nación <b>sí hay fuego amigo</b>: cuidado con la espada y las flechas en las peleas en grupo.</p>
+
+    <h3>El mercado de tu nación: el Puesto</h3>
+    <ol>
+      <li><b>Fabrícalo:</b> 4 tablones + 1 cofre. Necesitas tener nación.</li>
+      <li><b>Colócalo:</b> necesita un hueco de 3 de ancho, 2 de alto y 2 de fondo.</li>
+      <li><b>Llena el depósito:</b> clic derecho y mete lo que quieras vender.</li>
+      <li><b>Pon precios</b> (líder u oficial): elige el objeto, la <b>cantidad del lote</b> y el precio, y pulsa «Poner a la venta». En la lista «En venta» ves tus ofertas. También vale <code>/mercadonacion precio 10 16</code> (16 unidades por 10 monedas) con el objeto en la mano.</li>
+    </ol>
+    <p><b>Para comprar</b> en el puesto de otra nación necesitas <b>más de 30 de reputación</b> con ella. <b>Clic</b> compra un lote y <b>Mayús + clic</b> cinco. El dinero va a su tesorería.</p>
 
     <h3>Reputación: ¿amigo o enemigo?</h3>
-    <p>Cada nación apunta una <b>reputación</b> de los forasteros, de -100 a 100. Se mueve así:</p>
+    <p>Cada nación puntúa a los forasteros de -100 a 100. Míralo en <b>H → Reputación</b>.</p>
     <div class="tabla"><table>
       <tr><th>Lo que haces</th><th>Puntos</th></tr>
-      <tr><td>Comerciar con sus aldeanos (como mucho una vez por minuto)</td><td>+5</td></tr>
+      <tr><td>Comerciar con sus aldeanos (una vez por minuto)</td><td>+5</td></tr>
       <tr><td>Intentar romper sus construcciones</td><td>-5</td></tr>
       <tr><td>Golpear a su gente</td><td>-10</td></tr>
       <tr><td>Matar a su gente</td><td>-30</td></tr>
     </table></div>
-    <ul>
-      <li>Con <b>50 o más</b> eres <b>amigo</b>: abres sus puertas y comercias en su territorio.</li>
-      <li>Con <b>-50 o menos</b> eres <b>enemigo</b>: sus soldados y torretas te atacan.</li>
-      <li>El líder gestiona los puntos con <code>/reputacion</code>.</li>
-    </ul>
+    <div class="tabla"><table>
+      <tr><th>Tu reputación</th><th>Qué pasa</th></tr>
+      <tr><td>50 o más</td><td><b>Amigo</b>: abres sus puertas y comercias en su territorio.</td></tr>
+      <tr><td>Más de 30</td><td>Puedes comprar en su puesto.</td></tr>
+      <tr><td>-50 o menos</td><td><b>Enemigo</b>: soldados y torretas te atacan, y los soldados corren más.</td></tr>
+      <tr><td>-80 o menos</td><td>Sus soldados van más rápido y pegan más fuerte.</td></tr>
+      <tr><td>-100</td><td>Además aguantan más daño. Mejor no acercarse.</td></tr>
+    </table></div>
+    <p>El líder y los oficiales pueden ajustar los puntos con <code>/reputacion</code>.</p>
   </div>
 </section>
 
 <section id="guerra" class="revela">
   <div class="titulo"><h2>Alianzas y guerras</h2><p>Con quién te llevas bien, y cómo se pelea de verdad.</p><div class="adorno">✦</div></div>
   <div class="texto">
-    <figure class="foto" data-falta="Dibujo pendiente: ilustración de alianzas y guerra (mira IMAGENES-PENDIENTES.txt)"><img src="eldoria-img/dibujo-guerra.png" alt="Ilustración: dos ejércitos frente a frente y dos líderes dándose la mano" loading="lazy" onerror="this.parentNode.classList.add('falta')"></figure>
 
     <h3>Diplomacia</h3>
-    <p>Puedes tratar con otras naciones. Estos comandos los usa el líder o quien tenga permiso:</p>
     <ul>
-      <li><code>/nation ally request Nación</code>: pide una <b>alianza</b>. La otra nación acepta con <code>/nation ally accept Nación</code>.</li>
+      <li><code>/nation ally request Nación</code>: pide una <b>alianza</b>; la otra acepta con <code>/nation ally accept Nación</code>. Los aliados <b>no se hacen daño</b>.</li>
       <li><code>/nation nap request Nación</code>: propone un <b>pacto de no agresión</b>.</li>
-      <li><code>/nation enemy Nación</code> y <code>/nation neutral Nación</code>: marca a otra nación como enemiga o neutral.</li>
-      <li>Los aliados <b>no se hacen daño</b> entre ellos.</li>
+      <li><code>/nation enemy Nación</code> y <code>/nation neutral Nación</code>: la marcas como enemiga o neutral.</li>
     </ul>
-    <figure class="foto" data-falta="Captura pendiente: pantalla de diplomacia de la nación"><img src="eldoria-img/captura-diplomacia.png" alt="Captura de la pantalla de diplomacia" loading="lazy" onerror="this.parentNode.classList.add('falta')"></figure>
 
-    <h3>La guerra</h3>
-    <p>Una guerra se gana <b>capturando los terrenos del enemigo</b>. Cada captura suma puntos y la primera nación que llega a <b>100 puntos</b> gana.</p>
+    <h3>La guerra en una frase</h3>
+    <p>Se gana <b>conquistando terrenos del enemigo</b> y venciendo a los suyos: la primera nación que llega a <b>100 puntos</b> gana.</p>
+
+    <h3>Antes de declarar</h3>
     <ul>
-      <li>Escribe <code>/war help</code> para ver cómo se declara.</li>
-      <li>El administrador tiene que <b>aprobar</b> cada guerra.</li>
-      <li><b>Solo se puede declarar si hay jugadores conectados de las dos naciones.</b> Nadie se despierta con la casa conquistada.</li>
-      <li>Una nación puede estar como mucho en <b>3 guerras</b> a la vez.</li>
-      <li>Al terminar hay un tiempo de protección para recuperarse.</li>
-      <li>Se puede <b>negociar la paz</b>: ceder terrenos, pagar reparaciones o pactar un tributo.</li>
+      <li>La declara el <b>líder o un oficial</b>. No necesita aprobación de nadie.</li>
+      <li>Tiene que haber <b>alguien conectado de las dos naciones</b>. Nadie se despierta con la casa conquistada.</li>
+      <li>Las dos tesorerías tienen que poder cubrir la <b>apuesta</b>.</li>
+      <li>Cada nación puede estar como mucho en <b>3 guerras</b> a la vez.</li>
     </ul>
-    <p>Con la tecla <b>,</b> (coma) abres el <b>panel de guerra</b>, donde ves las guerras activas.</p>
-    <figure class="foto" data-falta="Captura pendiente: el panel de guerra (tecla coma)"><img src="eldoria-img/captura-guerra.png" alt="Captura del panel de guerra" loading="lazy" onerror="this.parentNode.classList.add('falta')"></figure>
+
+    <h3>Una guerra paso a paso</h3>
+    <ol>
+      <li><b>Declara.</b> Con <code>/war help</code> ves los comandos.</li>
+      <li><b>Apuesta.</b> Se abre un menú: desde <b>50 monedas</b>, con los botones <code>±1</code>, <code>±10</code> y <code>±100</code>. Pulsa <b>Declarar la guerra</b>. Las dos naciones ponen lo mismo desde su tesorería.</li>
+      <li><b>Prepárate.</b> Hay <b>2 minutos</b> antes de que empiece: reúne gente, soldados y equipo.</li>
+      <li><b>Conquista.</b> Entra en un chunk del enemigo y aguanta dentro. Una persona sola tarda alrededor de <b>un minuto</b>; varios, menos. Si te vas o te echan, el progreso se va perdiendo.</li>
+      <li><b>El terreno cambia de dueño</b> en cuanto lo conquistas.</li>
+      <li><b>Gana</b> quien llegue antes a 100 puntos.</li>
+    </ol>
+
+    <h3>Cómo se suman puntos</h3>
+    <div class="tabla"><table>
+      <tr><th>Acción en guerra</th><th>Puntos</th></tr>
+      <tr><td>Conquistar terreno enemigo</td><td>Puntos por cada captura</td></tr>
+      <tr><td>Matar a un jugador enemigo</td><td>5</td></tr>
+      <tr><td>Matar a un soldado enemigo</td><td>1</td></tr>
+    </table></div>
+
+    <h3>Reglas de combate</h3>
+    <ul>
+      <li>Se ataca <b>por la superficie</b> (desde la altura 50 hacia arriba). Nada de conquistar con túneles.</li>
+      <li>Si te quedas <b>quieto más de un minuto</b>, dejas de contar para la captura.</li>
+      <li>Una nación <b>sin nadie conectado está protegida</b>: no se le puede conquistar terreno.</li>
+      <li>La protección de los terrenos cubre también explosiones y artilugios de Create.</li>
+      <li>Tu casa <b>no puede estar dentro de un terreno</b> (mira las Normas): defiéndela tú.</li>
+    </ul>
+
+    <h3>Cómo termina y quién cobra</h3>
+    <div class="tabla"><table>
+      <tr><th>Final</th><th>Qué pasa con la apuesta</th></tr>
+      <tr><td>Una nación llega a 100 puntos</td><td>La ganadora se lleva <b>todo lo apostado</b>.</td></tr>
+      <tr><td>Se firma la paz</td><td>Cada una recupera lo suyo.</td></tr>
+      <tr><td>Empate o la corta un administrador</td><td>Cada una recupera lo suyo.</td></tr>
+      <tr><td>24 horas sin que se conecte nadie de ninguna de las dos</td><td>La guerra caduca y se devuelve.</td></tr>
+      <tr><td>La guerra no llega a empezar</td><td>Se devuelve.</td></tr>
+    </table></div>
+    <p>La paz se puede <b>negociar</b>: ceder terrenos, pagar reparaciones o pactar un tributo. Las guerras no tienen límite de tiempo mientras alguien siga conectándose.</p>
+    <p>Con la tecla <b>,</b> (coma) abres el <b>panel de guerra</b> con las guerras activas.</p>
+  </div>
+</section>
+
+<section id="normas" class="revela">
+  <div class="titulo"><h2>Normas</h2><p>Pocas normas, sencillas.</p><div class="adorno">✦</div></div>
+  <div class="texto">
+    <ol>
+      <li><b>Lo típico:</b> no se puede usar X-ray ni duplicar objetos aprovechando bugs, ni nada parecido.</li>
+      <li><b>Si encuentras un fallo, avísalo.</b> No te aproveches de él.</li>
+      <li><b>No robes ni rompas en terrenos reclamados por otras naciones</b>, a no ser que estéis en guerra.</li>
+      <li><b>Tu casa debe estar entre las coordenadas -2500 y 2500</b> en cada eje (X y Z). Si no, estaremos todos muy lejos y será difícil jugar juntos.</li>
+      <li><b>Tu casa no puede estar protegida por un terreno de tu nación.</b> De la seguridad de tu casa te encargas tú, con torretas, el security o lo que prefieras.</li>
+      <li><b>Las granjas están permitidas, de momento.</b> Si el servidor empieza a rendir peor, puede que haya que limitarlas.</li>
+      <li><b>En una guerra se ataca siempre por la superficie.</b> No se pueden conquistar chunks con túneles subterráneos.</li>
+      <li><b>Los monstruos más duros llegan poco a poco:</b> las criaturas fuertes de Born in Chaos desde el <b>20 de diciembre de 2026</b> y sus jefes desde el <b>27</b>.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="controles" class="revela">
+  <div class="titulo"><h2>Controles y teclas</h2><p>Todo lo que se hace con una tecla, en una sola tabla.</p><div class="adorno">✦</div></div>
+  <div class="texto">
+    <p>Estas son las teclas que traen los mods del servidor. Si alguna no te funciona, mira abajo: <b>dos mods pueden usar la misma tecla</b> y tendrás que cambiar una en <b>Opciones → Controles</b>.</p>
+    <div class="tabla"><table>
+      <tr><th>Tecla</th><th>Qué hace</th></tr>
+      <tr><td><code>H</code></td><td>Menú de Eldoria: mercado, nación, tesorería, soldados</td></tr>
+      <tr><td><code>K</code></td><td>Mapa de terrenos: reclamar y quitar chunks</td></tr>
+      <tr><td><code>N</code></td><td>Menú de tu nación y tus compañeros (equipo)</td></tr>
+      <tr><td><code>,</code> (coma)</td><td>Panel de guerra: guerras activas</td></tr>
+      <tr><td><code>R</code></td><td>Dar órdenes a tus soldados</td></tr>
+      <tr><td><code>U</code></td><td>Elegir qué soldados forman tu equipo</td></tr>
+      <tr><td><code>J</code></td><td>Mapa grande (JourneyMap)</td></tr>
+      <tr><td><code>B</code></td><td>Crear un punto de referencia en el mapa</td></tr>
+      <tr><td><code>=</code> y <code>-</code></td><td>Acercar y alejar el minimapa</td></tr>
+      <tr><td><code>G</code></td><td>Huecos de accesorios (Curios)</td></tr>
+      <tr><td><code>I</code></td><td>Accesorios del Aether</td></tr>
+      <tr><td><code>V</code></td><td>Cartera de monedas</td></tr>
+      <tr><td><code>Ctrl + O</code></td><td>Mostrar u ocultar la lista de objetos (JEI)</td></tr>
+      <tr><td><code>Ctrl + F</code></td><td>Buscar en la lista de objetos</td></tr>
+      <tr><td><code>R</code> sobre un objeto de la lista</td><td>Ver cómo se fabrica</td></tr>
+      <tr><td><code>U</code> sobre un objeto de la lista</td><td>Ver para qué sirve</td></tr>
+    </table></div>
+    <h3>Si dos cosas usan la misma tecla</h3>
+    <p>Algunos mods eligen la misma tecla por defecto (por ejemplo <code>H</code>, <code>U</code>, <code>B</code> o <code>V</code>). Si pulsas una tecla y se abre otra cosa, ve a <b>Opciones → Controles</b>, busca la tecla en la lista (se marca en rojo cuando está repetida) y cambia una de las dos.</p>
+    <h3>Comandos útiles</h3>
+    <ul>
+      <li><code>/saldo</code>: tu dinero. <code>/pagar Nombre 50</code>: pagar a alguien.</li>
+      <li><code>/mercado</code>: abrir el mercado sin usar la tecla.</li>
+      <li><code>/nation create Nombre</code>: fundar tu nación. <code>/nation invite Nombre</code>: invitar.</li>
+      <li><code>/claim</code>: reclamar el chunk donde estás.</li>
+      <li><code>/tesoreria ingresar 50</code>: meter dinero en la tesorería.</li>
+      <li><code>/war help</code>: cómo declarar una guerra.</li>
+      <li><code>/skin set Nombre</code>: ponerte la skin de una cuenta original.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="reglas" class="revela">
+  <div class="titulo"><h2>La vida en el servidor</h2><p>Lo que te vas a encontrar al entrar.</p><div class="adorno">✦</div></div>
+  <div class="texto">
+    <h3>El spawn</h3>
+    <ul>
+      <li>La zona del spawn (unos <b>64 bloques</b> alrededor) está protegida: no se puede romper ni construir en ella.</li>
+      <li>Fuera del spawn, de la seguridad de tu casa te encargas tú (mira las normas).</li>
+    </ul>
+    <h3>Si te caes en combate</h3>
+    <ol>
+      <li>Quedas <b>malherido</b> en el suelo y te sale un aviso en el chat.</li>
+      <li>Un compañero te levanta <b>manteniendo clic derecho</b> sobre ti.</li>
+      <li>Si no quieres esperar, puedes rendirte <b>manteniendo clic izquierdo</b> unos 5 segundos.</li>
+      <li>Si mueres, tus cosas se quedan en tu <b>cadáver</b>. Con <code>U</code> puedes abrir el historial de muertes (si esa tecla abre otra cosa, mira la tabla de teclas).</li>
+    </ol>
+    <h3>Tu cuenta y tu contraseña</h3>
+    <ul>
+      <li><b>Cuenta original de Minecraft:</b> entras directamente, sin contraseña.</li>
+      <li><b>TLauncher:</b> la primera vez escribe <code>/register tucontraseña tucontraseña</code>. Las siguientes veces, <code>/login tucontraseña</code>. Usa siempre el mismo nombre de jugador o perderás tu personaje.</li>
+    </ul>
+    <h3>Ambiente y detalles</h3>
+    <ul>
+      <li>Hay <b>sonidos de ambiente</b> y el sonido cambia según el lugar donde estés (cuevas, casas, espacios abiertos).</li>
+      <li>Puedes colgar <b>cuadros con imágenes</b> en las paredes con el mod Immersive Paintings. Pide a un administrador que cuelgue el tuyo.</li>
+      <li>El <b>mapa</b> muestra a los animales, aldeanos y monstruos cercanos. Los monstruos salen en rojo y los aldeanos en verde.</li>
+    </ul>
   </div>
 </section>
 
@@ -332,7 +479,7 @@ footer{text-align:center;padding:40px 20px;border-top:1px solid var(--line);colo
     <ol class="pasos">
       <li><h3>Abre Minecraft 1.21.1 una vez</h3><p>En el launcher elige la versión <code>1.21.1</code>, pulsa Jugar y ciérralo cuando llegue al menú.</p></li>
       <li><h3>Instala NeoForge</h3><p>Descárgalo solo de <a href="https://neoforged.net" target="_blank" rel="noopener">neoforged.net</a>, versión <code>21.1.268</code> para 1.21.1. Ábrelo y elige <em>Install client</em>.</p></li>
-      <li><h3>Copia los mods</h3><p>Pulsa <code>Windows + R</code>, escribe <code>%appdata%\.minecraft</code> y entra en la carpeta <code>mods</code> (si no existe, créala). Si ya tenía mods, sácalos antes. Copia dentro todo lo de <code>ambos</code> y <code>solo-jugadores</code> del pack.</p></li>
+      <li><h3>Descomprime el pack</h3><p>Crea una carpeta nueva y vacía y descomprime allí <b>todo</b> el zip del pack. En <b>Instalaciones → NeoForge → Editar</b>, pon esa carpeta como <b>directorio del juego</b>. Si tenías una versión anterior del pack, borra antes <code>mods</code> y <code>config</code>.</p></li>
       <li><h3>Ajusta la RAM para que funcione mejor</h3><p>Instalaciones &rarr; pasa el rat&oacute;n por NeoForge &rarr; &ctdot; &rarr; Editar &rarr; M&aacute;s opciones, y sube el n&uacute;mero de <code>-Xmx</code>.</p></li>
       <li><h3>Juega y conéctate</h3><p>Elige la instalación de NeoForge y pulsa Jugar. Multijugador → Añadir servidor. Dirección: <code class="direccion"></code></p></li>
     </ol>
@@ -341,19 +488,21 @@ footer{text-align:center;padding:40px 20px;border-top:1px solid var(--line);colo
   <div class="guia" id="guia-tlauncher" hidden>
     <p class="aviso">⚠️ TLauncher no es oficial y ha tenido críticas por seguridad. No metas en él ninguna cuenta ni contraseña que uses en otro sitio.</p>
     <ol class="pasos">
-      <li><h3>Elige NeoForge 1.21.1</h3><p>En la lista de versiones, abajo, busca <code>NeoForge 1.21.1</code> y pulsa Instalar. Si no te aparece o no es la <code>21.1.265</code> o más nueva, avisa al administrador.</p></li>
+      <li><h3>Elige NeoForge 1.21.1</h3><p>En la lista de versiones, abajo, busca <code>NeoForge 1.21.1</code> y pulsa Instalar. Si no te aparece o no es la <code>21.1.268</code>, avisa al administrador.</p></li>
       <li><h3>Ábrelo una vez</h3><p>Entra hasta el menú del juego y ciérralo. Así se crean las carpetas.</p></li>
-      <li><h3>Copia los mods</h3><p>Pulsa el botón de la carpeta en TLauncher y entra en <code>mods</code> (si no existe, créala). Si ya tenía mods, sácalos antes. Copia dentro todo lo de <code>ambos</code> y <code>solo-jugadores</code> del pack.</p></li>
+      <li><h3>Descomprime el pack</h3><p>Pulsa el botón de la carpeta en TLauncher, borra las carpetas <code>mods</code> y <code>config</code> antiguas si las hay y descomprime ahí <b>todo</b> el zip del pack.</p></li>
       <li><h3>Ajusta la RAM para que funcione mejor</h3><p>La tienes en los ajustes de TLauncher (el engranaje).</p></li>
       <li><h3>Juega y conéctate</h3><p>Escribe tu nombre de jugador (usa siempre el mismo, o perderás tu personaje), pulsa Entrar al juego, Multijugador → Añadir servidor. Dirección: <code class="direccion"></code></p></li>
     </ol>
   </div>
-  <p class="elige">La primera vez que entres te pedirá crear una contraseña. Usa una que no uses en ningún otro sitio.</p>
+  <p class="elige">Si entras con una cuenta original, no te pide nada. Con TLauncher tendrás que escribir <code>/register tucontraseña tucontraseña</code> la primera vez y <code>/login tucontraseña</code> las siguientes. Usa una contraseña que no uses en ningún otro sitio.</p>
 </section>
 
 <section id="dudas" class="revela">
   <div class="titulo"><h2>Dudas de aventurero</h2><div class="adorno">✦</div></div>
   <details><summary>Me he caído en combate, ¿lo pierdo todo?</summary><p>Primero quedas malherido y un amigo puede levantarte manteniendo clic derecho sobre ti. Si nadie llega, tus cosas se quedan en tu cadáver para que vayas a por ellas.</p></details>
+  <details><summary>Los soldados de mi compañero no me hacen caso</summary><p>Si estáis en la misma nación sí te obedecen: mira al soldado y pulsa <code>R</code>. Si no, comprueba en <code>N</code> que los dos estáis en la misma nación.</p></details>
+  <details><summary>¿Hay fuego amigo?</summary><p>Sí, entre miembros de una misma nación también se hace daño. Cuidado en las peleas en grupo.</p></details>
   <details><summary>¿Cómo abro el mapa y marco un sitio?</summary><p>Con <code>J</code> abres el mapa grande y con <code>B</code> creas un punto de referencia.</p></details>
   <details><summary>La mochila y los puntos del mapa usan la misma tecla</summary><p>Cambia una de las dos en Opciones → Controles.</p></details>
   <details><summary>¿Cómo sé cómo se fabrica algo?</summary><p>En el inventario tienes la lista de objetos (JEI). Busca el objeto y haz clic para ver su receta.</p></details>
